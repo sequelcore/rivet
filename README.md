@@ -10,7 +10,9 @@ Webcam Utility Pro.
 ## Quick Start
 
 1. Put the Canon camera in Wi-Fi smartphone connection mode.
-2. Connect Windows to the camera Wi-Fi network.
+2. Connect Windows to the camera Wi-Fi network. To keep internet access, use
+   Ethernet or a second adapter for internet; see
+   [Hardware Setup](docs/hardware.md#keep-internet-access-on-a-second-adapter).
 3. List local IPv4 interfaces:
 
 ```bash
